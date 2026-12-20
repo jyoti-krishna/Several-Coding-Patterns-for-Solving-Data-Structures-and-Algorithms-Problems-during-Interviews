@@ -1,4 +1,3 @@
-```markdown
 # Additional Coding Patterns (18–21)
 
 ---
@@ -200,4 +199,3 @@ A **Monotonic Stack** maintains elements in strictly increasing or decreasing or
 - **Time Complexity:** $O(N)$ — each element is pushed and popped at most once.
 - **Space Complexity:** $O(N)$ for the stack/deque and result array.
 
-```
